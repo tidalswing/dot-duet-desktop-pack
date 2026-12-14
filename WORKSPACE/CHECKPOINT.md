@@ -1,0 +1,14 @@
+# Checkpoint
+- Observed at (UTC preferred):
+- Project environment and revision:
+- Task ID and responsible owner:
+- Claim (owner, timestamp, expires):
+- Intended action and approval reference, if needed:
+- Scheduled occurrence key (if applicable):
+- State: planned / in progress / verified / unknown / blocked
+- Last verified result and evidence:
+- Any action attempted and its observed result:
+- If unknown: what must be reconciled before anyone can retry:
+- Next authorized step and owner:
+- Approval or alert needed:
+- Stop condition:
