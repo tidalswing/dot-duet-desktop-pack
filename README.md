@@ -6,7 +6,7 @@
 
 Give two desktop AI assistants one local project folder for decisions, verified checkpoints, and the next safe step. Resume after a restart without guessing what shipped or repeating an action with an unknown outcome.
 
-**[Download the free ZIP](https://github.com/millemaster/dot-duet-desktop-pack/releases/latest) ·** Try a five-minute handoff: unzip the pack, open [the fictional example](EXAMPLE/PROJECT.md), and follow the [handoff walkthrough](SMOKE-TEST.md). No account, app installation, background service, or Quotient required to use the templates.
+**[Download the free ZIP](https://github.com/tidalswing/dot-duet-desktop-pack/releases/download/v0.2.0/Dot-Duet-Desktop-Pack-0.2.0.zip) ·** Try a five-minute handoff: unzip the pack, open [the fictional example](EXAMPLE/PROJECT.md), and follow the [handoff walkthrough](SMOKE-TEST.md). No account, app installation, background service, or Quotient required to use the templates.
 
 ## What you get
 - A blank [project workspace](WORKSPACE/PROJECT.md) and a filled-in synthetic example.
@@ -22,3 +22,5 @@ The folder is local storage, not a promise of local inference. A hosted assistan
 **Built by [Tidal Swing](https://tidalswing.ai/). Designed to complement [Quotient](https://quotient.technology/), never require it.**
 
 [MIT License](LICENSE). The pack is free to use and adapt.
+
+Explore the [Tidal Swing open-source library](https://github.com/tidalswing).
