@@ -19,7 +19,11 @@ Copy WORKSPACE into a project folder you control. In both assistants, select onl
 
 The folder is local storage, not a promise of local inference. A hosted assistant can receive files you share with it. Review whether Desktop or Documents sync to iCloud, Dropbox, or a shared repository. Review plugin access, indexing and provider settings first. Keep credentials, raw transcripts and unrelated client records out. “Duet” labels the second collaborator; this pack does not connect or modify a specific Duet product. Scheduling and duplicate protection are workflow conventions, not enforced features in this preview.
 
-**Built by [Tidal Swing](https://tidalswing.ai/). Designed to complement [Quotient](https://quotient.technology/), never require it.**
+## How it fits with Quotient
+
+Use the templates on their own. For teams that want a paid [Quotient](https://quotient.technology/) setup, the same checkpoint can guide handoffs between assistants. No integration is bundled.
+
+**Built by [Tidal Swing](https://tidalswing.ai/).**
 
 [MIT License](LICENSE). The pack is free to use and adapt.
 
